@@ -1,6 +1,6 @@
 # Clinical trial analysis pipeline (CDISC pilot study)
 
-![tests](https://github.com/YOUR-USERNAME/clinical-trial-pipeline/actions/workflows/ci.yml/badge.svg)
+![tests](https://github.com/Namrata-Gogineni/clinical-trial-pipeline/actions/workflows/ci.yml/badge.svg)
 
 A reproducible R pipeline that turns CDISC SDTM data from the public CDISC pilot study into analysis-ready ADaM datasets, then into summary tables and figures of the kind used in early-phase clinical trial reporting.
 
